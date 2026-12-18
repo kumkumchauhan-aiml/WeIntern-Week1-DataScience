@@ -1,0 +1,68 @@
+# Week 1 – Data Science Internship Report
+
+## 1. Introduction
+The objective of this project was to analyze Superstore Sales data using Python and identify useful business insights through data analysis and visualization.
+
+## 2. Tools and Technologies
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Google Colab
+
+## 3. Dataset Description
+The dataset contains sales transactions and information about orders, customers, products, regions, discounts, shipping, and profits.
+
+## 4. Data Cleaning and Preprocessing
+The following tasks were performed:
+- Inspected dataset structure and column names.
+- Checked missing values and duplicate records.
+- Standardized column names and text values.
+- Handled missing values.
+- Removed duplicate records.
+- Converted date columns into datetime format.
+- Exported the cleaned dataset.
+
+## 5. Exploratory Data Analysis
+The analysis covered:
+- Overall sales and business KPIs.
+- Monthly sales trends.
+- Top customers by sales and order count.
+- Customer segment performance.
+- Regional sales performance.
+- Product category performance.
+
+## 6. Key Performance Indicators
+
+| KPI | Result |
+|---|---:|
+| Total Revenue | 14,915,600.82 |
+| Total Orders | 5,496 |
+| Average Order Value | 2,713.90 |
+| Units Sold | 214,777 |
+
+## 7. Key Business Insights
+- Technology was the best-performing product category.
+- Office Supplies had the lowest category sales.
+- West was the highest-revenue region.
+- Corporate was the highest-revenue customer segment.
+- Global Troy Executive Leather Low-Back Tilter was the top revenue-generating product.
+- January 2009 recorded the highest monthly sales.
+- June 2011 recorded the lowest monthly sales.
+
+## 8. Data Visualization
+Created visualizations to understand:
+- Category-wise sales.
+- Monthly sales trends.
+- Region-wise sales distribution.
+- Sales dashboard KPIs.
+
+## 9. Conclusion
+This project provided practical experience in data cleaning, exploratory data analysis, KPI calculation, and visualization using Python. The analysis helped identify sales trends, customer segments, and business performance patterns.
+
+## 10. Deliverables
+- Jupyter Notebook
+- Cleaned Superstore dataset
+- Sales KPI summary
+- Customer and regional analysis
+- Sales visualizations
+- Dashboard mockup
